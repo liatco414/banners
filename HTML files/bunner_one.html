@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>באנר פביליון</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 207px;
+      height: 670px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+    }
+
+    .black-opacity {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.546);
+      z-index: 5;
+    }
+
+    .logo {
+      position: absolute;
+      z-index: 10;
+      width: 100%;
+      top: 20px;
+    }
+
+    .banner-text {
+      position: absolute;
+      z-index: 15;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      justify-content: center;
+      height: 100%;
+      font-size: 14px;
+      line-height: 1.3;
+      direction: rtl;
+      text-shadow: 2px 2px 4px black;
+      padding-top: 100px;
+    }
+
+    .banner-text h1 {
+      font-size: 24px;
+      font-weight: 900;
+      width: 100%;
+      margin: 0 0 10px 0;
+    }
+
+    .banner-text p {
+      width: 100%;
+      font-size: 20px;
+      margin: 0;
+    }
+
+    strong {
+      font-weight: bold;
+    }
+
+    .kosher {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+    }
+
+    .kosherjr {
+      width: 75%;
+      height: 70px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" onclick="window.open('https://pavilion-mehadrin.co.il/', '_blank')">
+    <video autoplay muted loop>
+      <source src="./videos/pavilion_1.mp4" type="video/mp4" />
+    </video>
+    <div class="black-opacity"></div>
+    <img class="logo" src="./videos/logo1.png" alt="לוגו פביליון" />
+    <div class="banner-text">
+      <h1>הכירו את מתחם האירועים של פביליון</h1>
+      <p>
+        • עיצוב יוקרתי <br />
+        • כשרות מהדרין <br />
+        • חוויה בלתי נשכחת <br /><br />
+        <strong>האירוע הבא שלכם - מתחיל כאן!</strong><br /><br />
+        <strong>לפרטים חייגו</strong><br />
+        <a href="tel:026482482" style="color: white; text-decoration: none;">☎️ 02-6482482</a><br />
+        <a href="https://wa.me/972504141419" target="_blank" style="color: white; text-decoration: none;">
+          <i
+            style="color: white; background-color: rgb(5, 197, 5); font-size: 20px; padding: 2px; border-radius: 5px;"
+            class="fa-brands fa-whatsapp"
+          ></i>
+          050-414-1419
+        </a>
+      </p>
+      <div class="kosher">
+        <img class="kosherjr" src="./videos/bdz1.png" alt="תעודת כשרות" />
+        <p style="font-size: 13px;">בשר חלק למהדרין לפי שיטת בית יוסף
+</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
